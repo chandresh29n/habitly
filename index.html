@@ -4,11 +4,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habitly</title>
+
+    <title>Habitly - Build Better Habits</title>
+
+    <meta name="description" content="Habitly helps you build better daily habits and stay consistent.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Habitly</h1>
-    <h2>Created by Chandresh N</h2>
-    <p>Build better habits, one day at a time!</p>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                Habitly<span class="logo-dot">.</span>
+            </a>
+
+            <div class="header-right">
+                <span class="header-date">Tuesday, 1 December</span>
+                <div class="profile-avatar">C</div>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR DAILY DASHBOARD</p>
+
+                <h1>Make every day <span>count.</span></h1>
+
+                <p class="welcome-text">
+                    Small habits. Big changes. Keep showing up for yourself.
+                </p>
+            </div>
+
+            <div class="welcome-badge">
+                ✨ Your journey starts here
+            </div>
+        </section>
+
+
+        <!-- Summary Statistics -->
+        <section class="stats-section" aria-label="Habit summary">
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">Done Today</span>
+                    <span class="stat-icon teal-icon">✓</span>
+                </div>
+
+                <h2>3<span>/5</span></h2>
+
+                <p>Habits completed today</p>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">Best Streak</span>
+                    <span class="stat-icon orange-icon">🔥</span>
+                </div>
+
+                <h2>12 <span>days</span></h2>
+
+                <p>Your personal best</p>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-label">This Week</span>
+                    <span class="stat-icon blue-icon">↗</span>
+                </div>
+
+                <h2>78<span>%</span></h2>
+
+                <p>Weekly completion rate</p>
+
+                <div class="stat-progress">
+                    <div></div>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- Habits Section -->
+        <section class="habits-section" aria-labelledby="habits-heading">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STAY ON TRACK</p>
+                    <h2 id="habits-heading">Your Daily Habits</h2>
+                </div>
+
+                <span class="habit-count">05 HABITS</span>
+            </div>
+
+
+            <div class="habit-grid">
+
+                <!-- Habit 1 -->
+                <article class="habit-card">
+                    <div class="card-top">
+                        <div class="habit-emoji purple">📚</div>
+                        <span class="streak">🔥 7 days</span>
+                    </div>
+
+                    <h3>Read a Book</h3>
+
+                    <p>Spend time reading and discovering something new.</p>
+
+                    <div class="card-bottom">
+                        <span class="habit-time">30 min / day</span>
+                        <button class="complete-btn" type="button">
+                            Complete <span>✓</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Habit 2 -->
+                <article class="habit-card">
+                    <div class="card-top">
+                        <div class="habit-emoji blue">💧</div>
+                        <span class="streak">🔥 12 days</span>
+                    </div>
+
+                    <h3>Drink Water</h3>
+
+                    <p>Stay hydrated and take care of your body.</p>
+
+                    <div class="card-bottom">
+                        <span class="habit-time">2 litres / day</span>
+                        <button class="complete-btn" type="button">
+                            Complete <span>✓</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Habit 3 -->
+                <article class="habit-card">
+                    <div class="card-top">
+                        <div class="habit-emoji orange">🏃</div>
+                        <span class="streak">🔥 5 days</span>
+                    </div>
+
+                    <h3>Daily Exercise</h3>
+
+                    <p>Keep moving and make physical activity a habit.</p>
+
+                    <div class="card-bottom">
+                        <span class="habit-time">30 min / day</span>
+                        <button class="complete-btn" type="button">
+                            Complete <span>✓</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Habit 4 -->
+                <article class="habit-card">
+                    <div class="card-top">
+                        <div class="habit-emoji green">💻</div>
+                        <span class="streak">🔥 9 days</span>
+                    </div>
+
+                    <h3>Learn Coding</h3>
+
+                    <p>Practice programming and develop new skills.</p>
+
+                    <div class="card-bottom">
+                        <span class="habit-time">1 hour / day</span>
+                        <button class="complete-btn" type="button">
+                            Complete <span>✓</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Habit 5 -->
+                <article class="habit-card">
+                    <div class="card-top">
+                        <div class="habit-emoji pink">🧘</div>
+                        <span class="streak">🔥 3 days</span>
+                    </div>
+
+                    <h3>Meditation</h3>
+
+                    <p>Take a peaceful break and refresh your mind.</p>
+
+                    <div class="card-bottom">
+                        <span class="habit-time">10 min / day</span>
+                        <button class="complete-btn" type="button">
+                            Complete <span>✓</span>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>
+                Built with care by <strong>Chandresh N</strong>
+            </p>
+
+            <p>
+                Built with the CodGen Frontend Internship |
+                <a href="https://codgen.in" target="_blank" rel="noopener noreferrer">
+                    codgen.in
+                </a>
+            </p>
+        </div>
+    </footer>
+
 </body>
 </html>
